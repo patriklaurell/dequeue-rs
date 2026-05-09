@@ -1,0 +1,5 @@
+[tasks.miritest]
+description = "Run Miri tests with proptest failure persistence disabled"
+env = { MIRIFLAGS = "-Zmiri-env-set=PROPTEST_DISABLE_FAILURE_PERSISTENCE=1" }
+command = "cargo"
+args = ["+nightly", "miri", "test"]
